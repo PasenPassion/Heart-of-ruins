@@ -1,0 +1,4 @@
+repository "废墟之心@daisy-567@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
